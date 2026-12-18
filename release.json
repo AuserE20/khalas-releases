@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "2.8",
-  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.8.27-r1.apk",
-  "sha256": "330902025d190e4dcd56be96e4025050c6cf77c28dd295cff2813471e9f750f5",
-  "notes": "هوية جديدة: حبر — خط Tajawal، نحاسي على أسود، الرئيسية من غير كروت حوالين الرقم، شاشة القفل بشريط نحاسي، وأيقونة جديدة مش ساعة."
+  "versionCode": 28,
+  "versionName": "2.8.1",
+  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.8.1.28-r1.apk",
+  "sha256": "876a2c5ce6c3742673800926d74d0e4a730b2d36b4484cd8759426358705f639",
+  "notes": "هوية «حبر»: خط Tajawal، نحاسي على أسود، رئيسية من غير كروت حوالين الرقم، شاشة قفل بشريط نحاسي، أيقونة جديدة، ومن غير إيموجي في صف المستوى. وكمان عنوان الشاشة بقى ملزوق في الطرف التاني مش جنب زرار الرجوع على 200%."
 }
