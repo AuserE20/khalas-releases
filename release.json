@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "2.3",
-  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.3.5-r1.apk",
-  "sha256": "5408c826e1ae6e17ec5e85d952ddb41e73d6feda7d19274c9a9921fbf8d7bcec",
-  "notes": "التحديث من جوه التطبيق، الوضع الصارم، فئات التطبيقات، وتحذيرات HyperOS."
+  "versionCode": 6,
+  "versionName": "2.4",
+  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.4.6-r1.apk",
+  "sha256": "6b2815e456156f3775322af39db18b769a1ebb439b28af54fa3f69afe9d9a897",
+  "notes": "نصوص الواجهة بقت في الموارد مع نسخة إنجليزية، تسميات لقارئ الشاشة، تقرير أسبوعي واحد، وقلب قرار بواجهات."
 }
