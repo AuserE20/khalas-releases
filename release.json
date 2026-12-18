@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
+  "versionCode": 14,
   "versionName": "2.6",
-  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.6.12-r1.apk",
-  "sha256": "786351bade6a2a911ec22f5762ef57649fffebbfe7d9e1f18435981943eb3550",
-  "notes": "التحديث بقى أول حاجة في الرئيسية بزرار واحد. خطوات الصلاحيات الأول، حل المشاكل مخفي، الوضع الصارم في الرئيسية، عدّاد التركيز، الشاشة بتفضل في مكانها، شاشة القفل بتتحرك، تأكيدات قبل الحذف، وأيقونات في اختيار التطبيقات."
+  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.6.14-r1.apk",
+  "sha256": "3633ca92703dd796bc1e97002e90d985df74e24ae4a329537c8be490009e6670",
+  "notes": "استعلامات الاستخدام بقت برّه الخيط الرئيسي من غير ما ترتيب القرار يتغير، وقواعد القفل اتفصلت في موديول لوحده. مفيش أي تغيير في الشكل."
 }
