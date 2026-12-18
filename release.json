@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "2.6",
-  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.6.21-r1.apk",
-  "sha256": "32fc1e71b0c142692f9207ba901d65329344a3d164eabe8975535baf4ce79f94",
-  "notes": "شاشة القفل بقت بتقول اسم التطبيق في سطر لوحده، والدقايق بالجمع الصحيح، والأرقام الكبيرة بتفضل في سطر واحد."
+  "versionCode": 26,
+  "versionName": "2.7",
+  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.7.26-r1.apk",
+  "sha256": "b3c4e2b2d4eb8f5fc50772e8da85ebb60ac00134988fe99c8c459a10500609b2",
+  "notes": "العربي بقى لغة التطبيق الافتراضية مهما كانت لغة الموبايل، وفيه اختيار لغة في الإعدادات. الحماية بتقوم لوحدها لو أندرويد قفلها، وشاشة «الحماية اتشالت» فيها أزرار البطارية والتشغيل التلقائي."
 }
