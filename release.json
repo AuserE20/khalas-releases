@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
+  "versionCode": 15,
   "versionName": "2.6",
-  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.6.14-r1.apk",
-  "sha256": "3633ca92703dd796bc1e97002e90d985df74e24ae4a329537c8be490009e6670",
-  "notes": "استعلامات الاستخدام بقت برّه الخيط الرئيسي من غير ما ترتيب القرار يتغير، وقواعد القفل اتفصلت في موديول لوحده. مفيش أي تغيير في الشكل."
+  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.6.15-r1.apk",
+  "sha256": "655fe410cec760b2d861161f3ce8814591a2336d4c3b07501adb0c2a9717da7c",
+  "notes": "إصلاح التثبيت: ملف classes.dex رجع جوه الأبك من غير فولدر، فالتثبيت بقى مقبول. نفس إصلاحات 2.6 كلها موجودة."
 }
