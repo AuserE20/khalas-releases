@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
+  "versionCode": 21,
   "versionName": "2.6",
-  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.6.16-r1.apk",
-  "sha256": "38389f9b4eb7342e4839a3c2b05a948a7b78406662df12c619525f5fed20a0e3",
-  "notes": "إصلاح التثبيت، وأزرار وحقول بتكبر مع حجم الخط، وشاشة القفل في نص الشاشة."
+  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.6.21-r1.apk",
+  "sha256": "0da333004b0c9aa4d1e90101ef923ce36f65c1459454e2cd9c203acd6be07816",
+  "notes": "شاشة القفل بقت بتقول اسم التطبيق في سطر لوحده، والدقايق بالجمع الصحيح، والأرقام الكبيرة بتفضل في سطر واحد."
 }
