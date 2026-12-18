@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
+  "versionCode": 16,
   "versionName": "2.6",
-  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.6.15-r1.apk",
-  "sha256": "655fe410cec760b2d861161f3ce8814591a2336d4c3b07501adb0c2a9717da7c",
-  "notes": "إصلاح التثبيت: ملف classes.dex رجع جوه الأبك من غير فولدر، فالتثبيت بقى مقبول. نفس إصلاحات 2.6 كلها موجودة."
+  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.6.16-r1.apk",
+  "sha256": "38389f9b4eb7342e4839a3c2b05a948a7b78406662df12c619525f5fed20a0e3",
+  "notes": "نفس إصلاح التثبيت، وكمان أزرار وحقول بتكبر مع حجم الخط فمفيش نص بيتقطع، وشاشة القفل بقت في نص الشاشة وبتتحرك لو المحتوى طويل."
 }
