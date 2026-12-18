@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
+  "versionCode": 19,
   "versionName": "2.6",
-  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.6.16-r1.apk",
-  "sha256": "38389f9b4eb7342e4839a3c2b05a948a7b78406662df12c619525f5fed20a0e3",
-  "notes": "نفس إصلاح التثبيت، وكمان أزرار وحقول بتكبر مع حجم الخط فمفيش نص بيتقطع، وشاشة القفل بقت في نص الشاشة وبتتحرك لو المحتوى طويل."
+  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.6.19-r1.apk",
+  "sha256": "4485097ad65fffbac9dbe502451ddf78466a1fd42856e1ff73cfa0320e515702",
+  "notes": "جولة قراءة الشاشات: الأرقام الكبيرة بتصغر لسطر واحد بدل ما الرقم يفضل لوحده، سطر المستوى بقى مضغوط، سهم الدخول بقى بيشاور شمال، و«د» بقت «دقيقة/دقيقتين/دقايق»."
 }
