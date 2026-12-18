@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "2.7",
-  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.7.26-r1.apk",
-  "sha256": "b3c4e2b2d4eb8f5fc50772e8da85ebb60ac00134988fe99c8c459a10500609b2",
-  "notes": "العربي بقى لغة التطبيق الافتراضية مهما كانت لغة الموبايل، وفيه اختيار لغة في الإعدادات. الحماية بتقوم لوحدها لو أندرويد قفلها، وشاشة «الحماية اتشالت» فيها أزرار البطارية والتشغيل التلقائي."
+  "versionCode": 27,
+  "versionName": "2.8",
+  "url": "https://raw.githubusercontent.com/AuserE20/khalas-releases/main/khalas-2.8.27-r1.apk",
+  "sha256": "330902025d190e4dcd56be96e4025050c6cf77c28dd295cff2813471e9f750f5",
+  "notes": "هوية جديدة: حبر — خط Tajawal، نحاسي على أسود، الرئيسية من غير كروت حوالين الرقم، شاشة القفل بشريط نحاسي، وأيقونة جديدة مش ساعة."
 }
